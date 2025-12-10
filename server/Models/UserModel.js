@@ -1,0 +1,12 @@
+import mongoose from "mongoose";
+
+const userShema = mongoose.Schema({
+    name :     {type : String , required : true},
+    email :    {type : String , required : true},
+    password : {type : String , required : true},
+    profilePic : {type : String , default : "user.png ", required : true},
+})
+
+
+const UserModel = mongoose.model("UserEvent" , userShema);
+export default UserModel 
